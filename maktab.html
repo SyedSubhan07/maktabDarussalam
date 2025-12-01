@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Maktab Darussalam – UI Requirements</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      color: #1f2933;
+      padding: 20px;
+    }
+
+    .page {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+
+    .branding {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-placeholder {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: #065f46;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    .branding-text h1 {
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .branding-text span {
+      font-size: 12px;
+      color: #6b7280;
+    }
+
+    .tag {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #dcfce7;
+      color: #065f46;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .title-block {
+      margin-bottom: 20px;
+    }
+
+    .title-block h2 {
+      font-size: 24px;
+      margin-bottom: 6px;
+    }
+
+    .title-block p {
+      font-size: 14px;
+      color: #6b7280;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 2.2fr 1.4fr;
+      gap: 20px;
+    }
+
+    @media (max-width: 900px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      .top-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 16px 18px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+      margin-bottom: 16px;
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .card-title {
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .pill {
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #eef2ff;
+      color: #3730a3;
+    }
+
+    .pill.green {
+      background: #dcfce7;
+      color: #065f46;
+    }
+
+    .pill.orange {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    ul {
+      list-style: none;
+      font-size: 13px;
+      color: #374151;
+    }
+
+    ul li {
+      padding-left: 16px;
+      position: relative;
+      margin-bottom: 4px;
+    }
+
+    ul li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: #16a34a;
+    }
+
+    .columns-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px 24px;
+    }
+
+    @media (max-width: 700px) {
+      .columns-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .section-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: #9ca3af;
+      margin-bottom: 6px;
+    }
+
+    .highlight-box {
+      background: #ecfdf3;
+      padding: 10px;
+      border-radius: 10px;
+      font-size: 13px;
+      color: #065f46;
+      border: 1px solid #bbf7d0;
+      margin-top: 8px;
+    }
+
+    .footer-note {
+      font-size: 12px;
+      color: #9ca3af;
+      margin-top: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="page">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+      <div class="branding">
+        <div class="logo-placeholder">MD</div>
+        <div class="branding-text">
+          <h1>Maktab Darussalam</h1>
+          <span>Website & Portal – UI Requirements Draft</span>
+        </div>
+      </div>
+      <div class="tag">Draft for Management Review</div>
+    </div>
+
+    <!-- OVERVIEW -->
+    <div class="title-block">
+      <h2>Project Overview</h2>
+      <p>
+        This is a rough UI-based requirements model for the official website and internal
+        management portal of <strong>Maktab Darussalam</strong>. This is for discussion only.
+      </p>
+    </div>
+
+    <div class="layout">
+
+      <!-- LEFT COLUMN -->
+      <div>
+
+        <!-- USERS -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="section-label">Users</div>
+              <div class="card-title">Who Will Use the System?</div>
+            </div>
+            <div class="pill green">User Roles</div>
+          </div>
+          <div class="columns-2">
+            <ul>
+              <li>Public Visitors</li>
+              <li>Parents / Guardians</li>
+              <li>Students</li>
+            </ul>
+            <ul>
+              <li>Teachers / Ustads</li>
+              <li>Admin / Management</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- PUBLIC WEBSITE -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="section-label">Public Website</div>
+              <div class="card-title">Main Pages</div>
+            </div>
+            <div class="pill">No Login</div>
+          </div>
+          <div class="columns-2">
+            <ul>
+              <li>Home</li>
+              <li>About Maktab</li>
+              <li>Courses / Classes</li>
+              <li>Admissions</li>
+            </ul>
+            <ul>
+              <li>Fees & Donations</li>
+              <li>Academic Calendar</li>
+              <li>Gallery</li>
+              <li>Contact Us</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- INTERNAL PORTAL -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="section-label">Internal Portal</div>
+              <div class="card-title">Phase 1 Modules</div>
+            </div>
+            <div class="pill orange">Login Required</div>
+          </div>
+          <div class="columns-2">
+            <ul>
+              <li>Admin Dashboard</li>
+              <li>Student Management</li>
+              <li>Classes & Timetable</li>
+            </ul>
+            <ul>
+              <li>Attendance</li>
+              <li>Fees Tracking</li>
+              <li>Announcements</li>
+            </ul>
+          </div>
+          <div class="highlight-box">
+            Simple and easy-to-use system for daily Maktab operations.
+          </div>
+        </div>
+
+        <!-- UI CONCEPT -->
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">General UI Concept</div>
+          </div>
+          <ul>
+            <li>Clean Islamic theme (Green & White)</li>
+            <li>Mobile-friendly responsive layout</li>
+            <li>Top menu for public website</li>
+            <li>Left-side menu for internal portal</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Implementation Plan</div>
+          </div>
+          <ul>
+            <li><strong>Phase 1:</strong> Full Public Website</li>
+            <li><strong>Phase 2:</strong> Admin + Teacher + Student Portal</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Discussion Points</div>
+          </div>
+          <ul>
+            <li>Single language or bilingual?</li>
+            <li>Online payment now or later?</li>
+            <li>Who will manage daily updates?</li>
+            <li>Reports needed in Phase 1 or 2?</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">How to Explain to Management</div>
+          </div>
+          <p style="font-size:13px; line-height:1.5;">
+            “This is the proposed UI structure for the Maktab Darussalam website and internal
+            system. Phase 1 will focus on a professional public website. Phase 2 will add
+            student, attendance and fees management. This is a base model for approval and planning.”
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-note">
+      Prepared for internal planning – Maktab Darussalam
+    </div>
+
+  </div>
+</body>
+
+</html>
